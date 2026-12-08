@@ -1,59 +1,30 @@
-# 👋 Welcome to My GitHub Profile!
+# Hi, I'm Yousef
 
-Hi, I'm **Yousef** 👨‍💻, a backend programmer specializing in **.NET development**. My focus is on building efficient, scalable, and user-friendly systems to solve real-world problems.
+**Backend Engineer (.NET) | Technical Team Leader** - building production AI systems and cloud-native backends on Azure.
 
----
+I design and ship backend systems with **ASP.NET Core**, and for the last couple of years I've been building **LLM and multi-agent systems** (Python + .NET): orchestrators, MCP servers, and AI platforms that run in production. Currently leading engineering at **Genesis AI**, where I own architecture across backend, AI, DevOps and cloud.
 
-## 🌟 About Me
-- 💻 **Backend Expertise**: Proficient in building APIs, backend systems, and working with tools like **ASP.NET Core** and **Blazor**.
-- 📱 **Mobile Development**: Crafting mobile apps using **Flutter**, with a focus on simplicity and performance.
-- 🌐 **Web Development**: Creating dynamic, responsive, and secure websites.
-- 🛠️ **Tech Enthusiast**: Passionate about exploring new technologies and enhancing workflows.
+## What I work with
 
----
+| Area | Stack |
+| --- | --- |
+| **Backend and APIs** | ASP.NET Core, Minimal APIs, Entity Framework Core, REST, SignalR |
+| **AI and LLM** | Multi-agent systems, Prompt Engineering, MCP servers and tools |
+| **Cloud and DevOps** | Azure (Container Apps, Service Bus, Blob Storage), Docker, GitLab CI/CD |
+| **Databases** | SQL Server, PostgreSQL |
+| **Frontend** | Blazor, Angular, Flutter |
 
-## 🛠️ Skills & Tools
-- **Languages**: C#, Python, Dart, JavaScript, C.
-- **Frameworks**: ASP.NET Core, Blazor, Flutter.
-- **Version Control**: Git, GitHub, GitLab.
-- **Database**: SQL Server, SQLite.
-- **DevOps**: CI/CD with GitLab pipelines.
-- **Others**: API Development, Authentication/Authorization systems, Local storage.
+## Selected work
 
----
+- **Financial ID** - multi-agent AI investment advisory platform: a CIO-level orchestrator coordinating specialist agents across equity research, valuation, news/sentiment, risk, portfolio strategy and AAOIFI-aligned Shariah compliance. Built on ASP.NET Core + Python, MCP, Azure and SignalR.
+- **[dotnet-aoun](dotnet-aoun)** - volunteer and donation platform with a .NET backend, Azure cloud infrastructure and a full DevOps pipeline.
+- **[dotnet-blazor-bakr](dotnet-blazor-bakr)** - Manage Products System: inventory, invoicing and reporting with ASP.NET Core + Blazor, real-time stock tracking and role-based auth.
+- **[dotnet-university](dotnet-university)** - university management system with an ASP.NET Core API, Angular frontend, course management, Q&A forum and grade tracking.
 
-## 🚀 Projects
-Here are some of my notable projects:
+## Let's connect
 
-1. **[Manage Products System](https://bakr.tryasp.net/)**  
-   A robust system for product management with a seamless user interface built using Blazor.
+- Portfolio: [yousefsite.com](https://yousefsite.com/)
+- LinkedIn: [in/eldosoky](https://www.linkedin.com/in/eldosoky/)
+- GitLab: [Yousef-Eldosoky](https://gitlab.com/Yousef-Eldosoky)
 
-2. **Health Wallet**  
-   A graduation project enabling users to store and share medical records securely across devices.
-
-3. **Roll Dice App**  
-   A fun Flutter-based app with interactive sound effects using the `audioplayers` package.
-
-4. **Flutter Todo App**  
-   A simple, intuitive task manager app with persistent local storage and swipe-to-delete functionality.
-
-For more, check out my repositories below!
-
----
-
-## 📈 GitHub Stats
-[![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Yousef-Eldosoky)](https://github.com/Yousef-Eldosoky) 
-
----
-
-## 🤝 Let's Collaborate
-I'm always open to collaborating on exciting projects and learning from the community. If you have an idea or need a developer for your team, feel free to reach out!
-
-📧 **Email**: eldosoky@yousefsite.com  
-🌐 **Website**: [Yousef's Site](https://yousefsite.com)  
-📱 **LinkedIn**: [Yousef Eldosoky](https://linkedin.com/in/Eldosoky)
-
----
-
-## 💬 Let's Connect!
-Feel free to browse through my projects or suggest improvements. Contributions are always welcome! 😊
+Always happy to talk about backend architecture, AI systems, or .NET on Azure.
